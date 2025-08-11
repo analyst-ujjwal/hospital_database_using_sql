@@ -1,0 +1,35 @@
+1. List all patients with their age, race, and sex.
+2. Find the average age of patients.
+3. Count the number of patients grouped by race.
+4. Count the number of patients grouped by sex.
+5. Find the number of patients with hypertension.
+6. List patients who have diabetes and coronary artery disease.
+7. Find the average days_change_of_status for each hospital.
+8. Get the number of expired patients by hospital.
+9. Find the distribution of patients by weekday_admit.
+10. Calculate the percentage of patients with cancer.
+11. List patients who were admitted on weekends.
+12. Find the hospital with the highest number of admissions.
+13. Get the count of patients grouped by group (e.g., Expired, Discharged).
+14. Find patients who were admitted after 8 PM.
+15. List all patients sorted by date_admit.
+16. List all lab test names available in the dataset.
+17. Find the average value of each lab test.
+18. Get the maximum value recorded for each test.
+19. Find all records where interpolated = 1.
+20. Count the number of records for each hospital.
+21. Find tests taken between time_start = 0 and time_end = 5.
+22. Get the earliest and latest time recorded for each hospital.
+23. Find the number of distinct tests performed in each hospital.
+24. List tests with average value greater than a certain threshold.
+25. Find all tests with 'Albumin' in their name.
+26. Get the average Albumin value for patients over 60 years old.
+27. Find patients with hypertension and their average test values.
+28. List top 5 patients with highest Creatinine values.
+29. Find correlation between diabetes and average Glucose levels.
+30. Get the average days_change_of_status for patients with low Albumin.
+31. Find hospital-wise average value of Hemoglobin tests.
+32. List patients admitted on Monday with abnormal WBC counts.
+33. Find patients with both cancer and high CRP levels.
+34. Get the distribution of lab test counts by race.
+35. Find average lab values for expired vs discharged patients.
